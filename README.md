@@ -4,7 +4,7 @@
 
 紫猫负责追，龙宝宝负责扑，豆包负责指挥。至于橙蟹，偶尔也会赢。
 
-[**下载 Windows x64 安装包 ↗**](https://github.com/loveq8888/wynne-prism/releases/download/v3.1.0/Wynne-Prism-3.1.0-Windows-x64.zip)　·　[版本与校验值](https://github.com/loveq8888/wynne-prism/releases/tag/v3.1.0)　·　[English](README.en.md)
+[**下载 Windows x64 安装包 ↗**](https://github.com/loveq8888/wynne-prism/releases/download/v3.1.1/Wynne-Prism-3.1.1-Windows-x64.zip)　·　[版本与校验值](https://github.com/loveq8888/wynne-prism/releases/tag/v3.1.1)　·　[English](README.en.md)
 
 ![龙宝宝扑向橙蟹，紫猫挤过来争宠，最后橙蟹反击](media/play.gif)
 
@@ -24,17 +24,17 @@ Wynne Prism 是给 **OpenBot Windows 桌面版**做的非官方像素桌宠。�
 
 需要 Windows 10 / 11 x64 和已安装的 OpenBot 桌面版。当前菜单为中文。其他系统、网页版和手机端不支持。
 
-1. 下载上方的 **Windows x64 安装包**，解压 ZIP，双击 `Wynne-Prism-3.1.0-Setup.exe`。GitHub 自动生成的 Source code 压缩包不含安装程序。
+1. 下载上方的 **Windows x64 安装包**，解压 ZIP，双击 `Wynne-Prism-3.1.1-Setup.exe`。GitHub 自动生成的 Source code 压缩包不含安装程序。
 2. 确认安装，打开 OpenBot 主聊天页，等输入框出现。无需管理员权限。安装目录附有独立夜景 HTML 预览，安装不会替换原壁纸。
 3. 没看到伙伴？双击桌面 **Wynne Prism**，或双击系统托盘图标。窗口太小、输入框隐藏或客户端改版都可能让定位暂时失效。先放大窗口并回到聊天页。
 
-本版本未做数字签名。请核对仓库地址和[发布页](https://github.com/loveq8888/wynne-prism/releases/tag/v3.1.0)的 SHA-256 校验值。遇到安全拦截请暂停安装，保留系统保护。
+本版本未做数字签名。请核对仓库地址和[发布页](https://github.com/loveq8888/wynne-prism/releases/tag/v3.1.1)的 SHA-256 校验值。遇到安全拦截请暂停安装，保留系统保护。
 
 ## 更新与恢复
 
 打开聊天图片时，伙伴自动让开，关闭预览后回来。若位置异常或伙伴消失，右键角色或系统托盘图标，选择 **一键重启**，无需退出 OpenBot。
 
-3.0.0 用户请先手动安装本版。此后启动时默认每天最多向 GitHub 检查一次更新（按 UTC 日期计）。发现新版后，程序校验更新签名和安装程序的 SHA-256，通过后自动安装并重启桌宠。联网失败或校验未通过会保留当前版本。可在右键菜单取消 **自动更新**，也能点 **检查更新** 手动操作。
+3.0.0 和 3.1.0 用户请先手动安装本版。此后启动时默认每天最多向 GitHub 检查一次更新（按 UTC 日期计）。发现新版后，程序校验更新签名和安装程序的 SHA-256，通过后自动安装并重启桌宠。联网失败或校验未通过会保留当前版本。可在右键菜单取消 **自动更新**，也能点 **检查更新** 手动操作。
 
 需回退时，关闭自动更新、卸载本版，再安装 [3.0.0](https://github.com/loveq8888/wynne-prism/releases/tag/v3.0.0)。
 
